@@ -20,6 +20,7 @@ import { cn, formatDate, formatNumber, formatPrice, getTimeFilter } from "@/lib/
 import {
   CalendarDays,
   ChevronsUpDown,
+  Github,
   RefreshCw,
   Search,
   TrendingDown,
@@ -132,26 +133,20 @@ export default function VolumePage() {
     <div className="px-3.75 md:px-10 lg:px-24 mx-auto p-6">
       <div className="mb-8">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
-          <div>
+          <div className="w-full flex justify-center flex-col items-center">
             <h1 className="text-3xl font-bold mb-2">Alpha代币交易量</h1>
             <p className="text-muted-foreground">
               Alpha代币的实时交易量和市场数据 ({filteredAndSortedTokens.length} 个代币)
             </p>
-            <p className="text-xs text-muted-foreground mt-1">
-              <a 
-                href="https://github.com/leo-web3/binance-alpha-volume-frontend" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="hover:text-primary transition-colors"
-              >
-                GitHub: binance-alpha-volume-frontend
-              </a>
-            </p>
+            <a
+              href="https://github.com/leo-web3/binance-alpha-volume-frontend"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-primary transition-colors flex items-center gap-1 absolute top-2 right-2 bg-black rounded-full p-2"
+            >
+              <Github className="w-5 h-5 fill-white stroke-white" />
+            </a>
           </div>
-          <Button onClick={loadTokenData} disabled={loading} className="sm:w-auto">
-            <RefreshCw className={cn("mr-2 h-4 w-4", loading && "animate-spin")} />
-            {loading ? "刷新中..." : "刷新"}
-          </Button>
         </div>
 
         <div className="flex flex-col sm:flex-row gap-4 mb-6">
@@ -177,6 +172,10 @@ export default function VolumePage() {
               <SelectItem value="90">最近90天</SelectItem>
             </SelectContent>
           </Select>
+          <Button onClick={loadTokenData} disabled={loading} className="sm:w-auto">
+            <RefreshCw className={cn("mr-2 h-4 w-4", loading && "animate-spin")} />
+            {loading ? "刷新中..." : "刷新"}
+          </Button>
         </div>
       </div>
 
