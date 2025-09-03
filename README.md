@@ -1,5 +1,7 @@
 # Alpha代币交易量监控平台
 
+> **GitHub 仓库**: [https://github.com/leo-web3/binance-alpha-volume-frontend](https://github.com/leo-web3/binance-alpha-volume-frontend)
+
 一个基于 Next.js 和 shadcn/ui 构建的实时代币交易数据监控平台，专门用于展示 Binance Alpha 代币的交易量和市场数据。
 
 ![Next.js](https://img.shields.io/badge/Next.js-15.5.2-black)

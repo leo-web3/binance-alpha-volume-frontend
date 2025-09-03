@@ -137,6 +137,16 @@ export default function VolumePage() {
             <p className="text-muted-foreground">
               Alpha代币的实时交易量和市场数据 ({filteredAndSortedTokens.length} 个代币)
             </p>
+            <p className="text-xs text-muted-foreground mt-1">
+              <a 
+                href="https://github.com/leo-web3/binance-alpha-volume-frontend" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="hover:text-primary transition-colors"
+              >
+                GitHub: binance-alpha-volume-frontend
+              </a>
+            </p>
           </div>
           <Button onClick={loadTokenData} disabled={loading} className="sm:w-auto">
             <RefreshCw className={cn("mr-2 h-4 w-4", loading && "animate-spin")} />
